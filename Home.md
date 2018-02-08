@@ -4,3 +4,5 @@ Welcome to the ithitools wiki! Look here for pages explaining how to use the ith
 
 * [Comparing capture with Wireshark and Dnscap](https://github.com/private-octopus/ithitools/wiki/Comparing-capture-with-Wireshark-and-Dnscap) 
 
+* [How to set up capture times](https://github.com/private-octopus/ithitools/wiki/How-to-set-up-capture-times)
+
