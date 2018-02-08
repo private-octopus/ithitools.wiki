@@ -2,4 +2,6 @@ On Linux, building the tool produces not only the regular and the test executabl
 ~~~
 dnscap <dnscap-parameters> -P /path/to/libithicap.so -o <ithi-capture-file.csv>
 ~~~
-The "-o" parameter specifies the output file, in CSV format. The "-P" parameter specifies the location of the "ithicap" extension. The dnscap parameters provide parameters of the capture.
+The "-o" parameter specifies the output file, in CSV format. The "-P" parameter specifies the location of the "ithicap" extension; this depends on how you installed ithitools. The dnscap parameters provide parameters of the capture.
+
+Dnscap is maintained by [OARC](https://www.dns-oarc.net/tools/dnscap). The program can be downloaded [from github](https://github.com/DNS-OARC/dnscap). 
