@@ -4,10 +4,13 @@ In the ITHI project, the metrics M4 and M6 aim at understanding DNS usage. They 
 
  * Set these four times to correspond to:
 
- ** One capture in the morning, during a work hour of a work day,
- ** A second capture in the afternoon, during a work hour of a work day,
- ** A third capture during the evening of a work day,
- ** A fourth capture during a weekend.
+     ** One capture in the morning, during a work hour of a work day,
+
+     ** A second capture in the afternoon, during a work hour of a work day,
+
+     ** A third capture during the evening of a work day,
+
+     ** A fourth capture during a weekend.
 
  * Each of these capture sessions should try capture one million transactions.
 
