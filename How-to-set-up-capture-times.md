@@ -23,3 +23,6 @@ These rules are designed to minimize statistical bias. We are concerned with thr
  3) Internet usage may vary based on the day of the week. For example, people are more likely to watch movies or ballgames during weekends than during week days.
 
 We are addressing the locality bias by recruiting volunteers in many countries and regions. But in each of these volunteers to capture as much as possible the variations between different hours of the day (working or leisure) and different days of the week (workdays and weekends).
+
+When you are writing the capture script, please make sure that it create capture file names that
+include the date of the capture, such as "mysite-2018-04-01.csv".
