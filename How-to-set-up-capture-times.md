@@ -1,4 +1,4 @@
-In the ITHI project, the metrics M4 and M6 aim at understanding DNS usage. They are computed by aggregating capture from multiple sources. Each of these sources is a network operator, managing a DNS recursive resolver. If you have volunteered to be one of these sources, thank you! Hopefully, the following rules will help you setting up the capture in a useful way:
+In the ITHI project, the metrics M4 M6 and M8 aim at understanding DNS usage. They are computed by aggregating capture from multiple sources. Each of these sources is a network operator, managing a DNS recursive resolver. If you have volunteered to be one of these sources, thank you! Hopefully, the following rules will help you setting up the capture in a useful way:
 
  * Set up a capture script to run at least once a week, but preferably 4 times.
 
