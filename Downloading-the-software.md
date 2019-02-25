@@ -11,6 +11,6 @@ sudo apt-get install ithitools
 ```
 If you install the packaged version, you will receive new versions of the software automatically as we package them, using the regular "update" process on Centos or on Ubuntu.
 
-The package is only avalaible for the recent versions of Centos/Fedora and Ubuntu. We also verify that the tool correctly builds and that the tests succeed on Windows, and FreeBSD. On those systems, please download the sources from [GitHub](https://gihub.com/private-octopus/ithitools/) and build them as explained in the README.
+The package is only avalaible for the recent versions of Centos/Fedora and Ubuntu. We also verify that the tool correctly builds and that the tests succeed on Windows, and FreeBSD. On those systems, please download the sources from [GitHub](https://github.com/private-octopus/ithitools/) and build them as explained in the README.
 
 The capture is best used in conjunction with DNSCAP, as explained [here](https://github.com/private-octopus/ithitools/wiki/Capture-of-DNS-statistics-using-dnscap-and-ithicap).
