@@ -28,5 +28,5 @@ The rows of the CSV files are computed using the function `load_m3` of the pytho
 * localdomain: queries to the ".localdomain" TLD
 * corp: queries to the ".corp" TLD
 * mail: queries to the ".mail" TLD
-* other_names: NX-Domain queries not already counted as dga, jumbo, local, localhost, rfc6761, home, lan, internal, ip, localdomain, corp, mail or other_names.
+* other_names: NX-Domain queries not already counted as dga, jumbo, local, localhost, rfc6761, home, lan, internal, ip, localdomain, corp, or mail.
 
