@@ -1,16 +1,8 @@
 In the ITHI project, the metrics M4 M6 and M8 aim at understanding DNS usage. They are computed by aggregating capture from multiple sources. Each of these sources is a network operator, managing a DNS recursive resolver. If you have volunteered to be one of these sources, thank you! Hopefully, the following rules will help you setting up the capture in a useful way:
 
- * Set up a capture script to run at least once a week, but preferably 4 times.
+ * Set up a capture script to run once a day on each selected instance
 
- * Set these four times to correspond to:
-
-     - One capture in the morning, during a work hour of a work day,
-
-     - A second capture in the afternoon, during a work hour of a work day,
-
-     - A third capture during the evening of a work day,
-
-     - A fourth capture during a weekend.
+ * Pick a different time each day to run the script
 
  * Each of these capture sessions should try capture one million transactions.
 
@@ -24,5 +16,4 @@ These rules are designed to minimize statistical bias. We are concerned with thr
 
 We are addressing the locality bias by recruiting volunteers in many countries and regions. But in each of these volunteers to capture as much as possible the variations between different hours of the day (working or leisure) and different days of the week (workdays and weekends).
 
-When you are writing the capture script, please make sure that it create capture file names that
-include the date of the capture, such as "mysite-2018-04-01.csv".
+When you are writing the capture script, create files that identify the organization, the server instance and the date of the capture, such as "example-nw17-2018-04-01.csv".
