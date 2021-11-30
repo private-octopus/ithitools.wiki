@@ -35,3 +35,7 @@ Capture scripts are typically launched using `cron` on the capture server, using
 # Run at 3:05 pm on Sunday
 5 15 * * 7 local/capture-script.sh
 ```
+The string `local/capture-script.sh` in this example should of course be replaced by the actual location of the script on the server.
+
+When an organization performs captures on several server instances, it should has much as possible use different capture times on different
+servers.
