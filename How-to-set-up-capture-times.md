@@ -16,4 +16,22 @@ These rules are designed to minimize statistical bias. We are concerned with thr
 
 We are addressing the locality bias by recruiting volunteers in many countries and regions. But in each of these volunteers to capture as much as possible the variations between different hours of the day (working or leisure) and different days of the week (workdays and weekends).
 
-When you are writing the capture script, create files that identify the organization, the server instance and the date of the capture, such as "example-nw17-2018-04-01.csv".
+When you are writing the capture script, create files that identify the organization, the server instance and the date of the capture, such as "example-nw17-2018-04-01.csv". The syntax of capture scripts is defined in [another page on this wiki](https://github.com/private-octopus/ithitools/wiki/Capture-of-DNS-statistics-using-dnscap-and-ithicap).
+
+Capture scripts are typically launched using `cron` on the capture server, using a `crontab` entry for each day of the week, such as for example:
+```
+# Run at 9:05 am on Monday
+5 9 * * 1 local/capture-script.sh
+# Run at 2:05 pm on Tuesday
+5 14 * * 2 local/capture-script.sh
+# Run at 7:05 pm on Wednesday
+5 19 * * 3 local/capture-script.sh
+# Run at 12:05 am on Thursday
+5 0 * * 4 local/capture-script.sh
+# Run at 5:05 am on Friday
+5 5 * * 5 local/capture-script.sh
+# Run at 10:05 am on Saturday
+5 10 * * 6 local/capture-script.sh
+# Run at 3:05 pm on Sunday
+5 15 * * 7 local/capture-script.sh
+```
